@@ -67,4 +67,4 @@ Known limitations:
 
 ## License
 
-MIT © 2018 [Karl Horning](https://github.com/Karl-Horning/)
+Released under the [MIT License](./LICENSE) by [Karl Horning](https://github.com/Karl-Horning).
